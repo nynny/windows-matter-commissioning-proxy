@@ -1,0 +1,2 @@
+bleak==1.1.1; sys_platform == "win32"
+websockets==16.0
